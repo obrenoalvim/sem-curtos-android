@@ -193,7 +193,12 @@ class FeedExitService : AccessibilityService() {
         val passou = vistoEm?.takeIf { appVisto == pacote }?.let { agora - it } ?: 0
         if (passou in 1 until INTERVALO_DO_RELOGIO_MS) return
         vistoEm = agora
-        guardarUso(pacote, usoDeHoje(pacote).mais(passou.coerceAtMost(2 * INTERVALO_DO_RELOGIO_MS)))
+        val antes = usoDeHoje(pacote)
+        val depois = antes.mais(passou.coerceAtMost(2 * INTERVALO_DO_RELOGIO_MS))
+        guardarUso(pacote, depois)
+        if (entrouNoUltimoMinuto(limiteDe(pacote), antes, depois)) {
+            Toast.makeText(this, getString(R.string.tempo_acabando, nomeDoApp(pacote)), Toast.LENGTH_LONG).show()
+        }
     }
 
     private fun sairDoReels(tela: AccessibilityNodeInfo): Boolean {

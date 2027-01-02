@@ -22,4 +22,14 @@ class UsoTest {
         assertEquals(false, acabouOTempo(30, quinzeMinutos))
         assertEquals(false, acabouOTempo(0, quinzeMinutos))
     }
+
+    @Test
+    fun avisaUmaVezNoUltimoMinuto() {
+        assertEquals(true, entrouNoUltimoMinuto(5, Uso(1, 239_500), Uso(1, 240_500)))
+        assertEquals(false, entrouNoUltimoMinuto(5, Uso(1, 240_500), Uso(1, 241_500)))
+        assertEquals(false, entrouNoUltimoMinuto(5, Uso(1, 100_000), Uso(1, 101_000)))
+        assertEquals(false, entrouNoUltimoMinuto(5, Uso(1, 239_500), Uso(1, 300_000)))
+        assertEquals(false, entrouNoUltimoMinuto(0, Uso(1, 239_500), Uso(1, 240_500)))
+        assertEquals(false, entrouNoUltimoMinuto(5, Uso(0, 239_500).em(1), Uso(1, 500)))
+    }
 }

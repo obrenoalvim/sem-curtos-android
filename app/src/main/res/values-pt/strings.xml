@@ -15,6 +15,7 @@
     <string name="limite_instagram">As conversas não contam e continuam abertas quando o tempo acaba.</string>
     <string name="limite_outros">Quando o tempo acaba, o app fecha até amanhã.</string>
     <string name="tempo_acabou">Seu tempo de %1$s acabou por hoje.</string>
+    <string name="tempo_acabando">Falta 1 minuto de %1$s por hoje.</string>
     <string name="usado_hoje">%1$d de %2$d min hoje</string>
     <string name="sem_limite">Sem limite</string>
     <string name="minutos">%1$d min</string>
@@ -47,7 +48,7 @@
     <string name="bateria">Bateria sem restrição</string>
     <string name="explica_bateria">Toque e aceite.</string>
     <string name="avisos">Notificações</string>
-    <string name="explica_avisos">Para avisar se o bloqueio parar.</string>
+    <string name="explica_avisos">Para avisar se o bloqueio parar ou se um limite do dia estiver acabando.</string>
     <string name="sem_inicio_automatico">Início automático desligado</string>
     <string name="aviso_inicio_automatico">O celular pode derrubar o bloqueio. Toque para resolver.</string>
 </resources>

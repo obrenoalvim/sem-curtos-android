@@ -16,6 +16,7 @@
     <string name="limite_instagram">Chats do not count and stay open when time runs out.</string>
     <string name="limite_outros">When time runs out, the app closes until tomorrow.</string>
     <string name="tempo_acabou">Your time on %1$s is over for today.</string>
+    <string name="tempo_acabando">1 minute left on %1$s today.</string>
     <string name="usado_hoje">%1$d of %2$d min today</string>
     <string name="sem_limite">No limit</string>
     <string name="minutos">%1$d min</string>
@@ -48,7 +49,7 @@
     <string name="bateria">Unrestricted battery</string>
     <string name="explica_bateria">Tap and accept.</string>
     <string name="avisos">Notifications</string>
-    <string name="explica_avisos">To tell you if blocking stops.</string>
+    <string name="explica_avisos">To tell you if blocking stops or a daily limit is about to end.</string>
     <string name="sem_inicio_automatico">Autostart is off</string>
     <string name="aviso_inicio_automatico">Your phone may shut the blocking down. Tap to fix it.</string>
 </resources>

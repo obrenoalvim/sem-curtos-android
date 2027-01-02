@@ -35,7 +35,7 @@ O app não altera o Instagram nem o YouTube. Ele percebe que uma tela de vídeo 
 | Início, Explorar ou perfil do Instagram, com **Só conversas** ligado | Vai para as conversas |
 | Um vídeo no feed do Instagram | Cobre e, quando você para nele, rola até o próximo post |
 | Shorts no YouTube | Volta |
-| Instagram, YouTube ou um navegador depois do tempo escolhido em **Limite por dia** | Fecha o app até o dia seguinte. No Instagram, as conversas continuam abertas e não gastam tempo. Vídeo curto continua bloqueado mesmo com tempo sobrando |
+| Instagram, YouTube ou um navegador depois do tempo escolhido em **Limite por dia** | Avisa um minuto antes e depois fecha o app até o dia seguinte. No Instagram, as conversas continuam abertas e não gastam tempo. Vídeo curto continua bloqueado mesmo com tempo sobrando |
 | Um app de banco que você escolheu | Se desliga para o banco abrir |
 | Endereço de Shorts, Reels, TikTok ou Kwai no Brave, Chrome, Edge ou Vivaldi | Volta |
 | O Spotlight do Snapchat | Volta |

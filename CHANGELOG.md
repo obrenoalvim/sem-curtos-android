@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- A notice when one minute is left of the daily limit for an app.
+
 ## [0.3.0] - 2026-12-30
 
 ### Added
