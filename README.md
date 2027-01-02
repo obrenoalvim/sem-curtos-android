@@ -35,7 +35,7 @@ The app does not change Instagram or YouTube. It notices that a short-video scre
 | Home, Explore or a profile on Instagram, with **Chats only** turned on | Goes to your chats |
 | A video in the Instagram feed | Covers it and scrolls to the next post when you stop on it |
 | Shorts on YouTube | Goes back |
-| Instagram, YouTube or a browser after the time you set under **Daily limit** | Closes the app until tomorrow. On Instagram your chats stay open and do not use up time. Short videos stay blocked even with time left |
+| Instagram, YouTube or a browser after the time you set under **Daily limit** | Warns you one minute before, then closes the app until tomorrow. On Instagram your chats stay open and do not use up time. Short videos stay blocked even with time left |
 | A bank app you chose | Turns itself off so the bank can open |
 | A Shorts, Reels, TikTok or Kwai address in Brave, Chrome, Edge or Vivaldi | Goes back |
 | Spotlight on Snapchat | Goes back |

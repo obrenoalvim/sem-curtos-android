@@ -7,3 +7,8 @@ data class Uso(val dia: Long, val ms: Long) {
 }
 
 fun acabouOTempo(limiteMinutos: Int, usoDeHoje: Uso) = limiteMinutos > 0 && !usoDeHoje.cabeEm(limiteMinutos)
+
+fun entrouNoUltimoMinuto(limiteMinutos: Int, antes: Uso, depois: Uso): Boolean {
+    val aviso = limiteMinutos * 60_000L - 60_000L
+    return limiteMinutos > 0 && antes.ms < aviso && depois.ms >= aviso && depois.cabeEm(limiteMinutos)
+}
